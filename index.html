@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nexus Neofox — Digital Marketing & Tech</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Nexus Neofox — WhatsApp Automation, AI Agents, Apps, Websites & Digital Marketing" />
+
+  <style>
+    :root{
+      --bg-1: #071126;
+      --bg-2: #0d1626;
+      --accent: #6c7bff;
+      --accent-2: #8b5cf6;
+      --glass: rgba(255,255,255,0.05);
+      --muted: rgba(255,255,255,0.7);
+    }
+
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg-1),var(--bg-2));
+      color: #ffffff; /* force white text everywhere as you requested */
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* NAV */
+    .navbar{
+      background: rgba(8,12,24,0.55);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+    .navbar-brand { font-weight:800; letter-spacing: .2px; }
+    .nav-link { color: rgba(255,255,255,.9) !important; font-weight:600; }
+    .nav-link:hover { color: white !important; }
+
+    /* HERO */
+    .hero {
+      padding: 5.5rem 0;
+      position: relative;
+    }
+    .hero .kicker {
+      display:inline-block;
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#fff; padding:.3rem .75rem; border-radius:999px; font-weight:700; font-size:.85rem;
+      box-shadow:0 8px 30px rgba(107,114,255,0.12);
+    }
+    .hero h1 { font-size: clamp(1.8rem,4vw,3.4rem); font-weight:900; margin-top:1rem; line-height:1.05;}
+    .hero p.lead { color: var(--muted); font-size:1.05rem; max-width:66ch; }
+    .btn-primary-gradient {
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      border: none;
+      font-weight:700;
+      box-shadow:0 10px 30px rgba(108,123,255,0.18);
+    }
+
+    /* CARDS & SECTIONS */
+    .card-modern {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));
+      border: 1px solid rgba(255,255,255,0.04);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+    .service-title { font-weight:800; color: #fff; }
+    .service-sub { color: var(--muted); }
+
+    /* IMAGES */
+    .hero-img {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(3,7,18,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    /* FOOTER */
+    footer { padding: 2.25rem 0; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.03); }
+
+    /* Responsive tweaks */
+    @media (max-width: 991px) {
+      .hero { padding: 3.5rem 0; text-align:center; }
+      .hero .row > [class*="col-"] { margin-bottom: 1.1rem; }
+      .btn-group-centered { justify-content:center; display:flex; gap:.6rem; }
+    }
+
+    /* small utilities */
+    .muted { color: var(--muted); }
+    .pill { background: rgba(108,123,255,0.09); padding:.4rem .75rem; border-radius:999px; font-weight:700; color:#e8ecff; }
+    .feature-list li { margin-bottom:.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <!-- replace with your logo file from images/ if you have one -->
+        <img src="images/image_p1_2.jpeg" alt="logo" style="height:44px;width:44px;object-fit:cover;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.4)">
+        <span>Nexus Neofox</span>
+      </a>
+
+      <button class="navbar-toggler btn btn-link text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon" style="filter:invert(1);">☰</span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#whatsapp">WhatsApp</a></li>
+          <li class="nav-item"><a class="nav-link" href="#apps">Apps</a></li>
+          <li class="nav-item"><a class="nav-link" href="#marketing">Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3"><a class="btn btn-primary-gradient" href="#contact">Get a Quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="kicker">Digital Marketing • Tech Solutions</span>
+          <h1>Accelerate growth with WhatsApp Automation, AI Agents & Conversion-first Marketing</h1>
+          <p class="lead">We convert website visitors into customers using automated WhatsApp funnels, data-driven ads, SEO and world-class product & app engineering.</p>
+
+          <div class="d-flex gap-2 mt-4 btn-group-centered">
+            <a class="btn btn-primary-gradient btn-lg" href="#contact">Get Free Audit</a>
+            <a class="btn btn-outline-light btn-lg" href="#services">Explore Services</a>
+          </div>
+
+          <div class="d-flex gap-3 mt-4 flex-wrap">
+            <div class="pill">24/7 Automation</div>
+            <div class="pill">Lead Gen</div>
+            <div class="pill">Cloud Ready</div>
+          </div>
+
+        </div>
+
+        <div class="col-lg-5 d-flex justify-content-center">
+          <!-- HERO IMAGE from your PDF images folder -->
+          <div class="hero-img w-100">
+            <img src="images/image_p1_1.jpeg" alt="Hero" style="width:100%;height:100%;object-fit:cover;display:block">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <div class="row align-items-end mb-4">
+        <div class="col-md-8">
+          <h2 class="mb-1">Our Services</h2>
+          <p class="muted mb-0">End-to-end digital marketing & technology services — designed to drive measurable growth.</p>
+        </div>
+        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+          <a class="btn btn-outline-light" href="#contact">Request Proposal</a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card-modern h-100">
+            <h5 class="service-title">WhatsApp Automation</h5>
+            <p class="service-sub">AI chatbots, booking flows, order taking and support inside WhatsApp.</p>
+            <ul class="feature-list muted">
+              <li>Sales & Enquiry bots</li>
+              <li>Appointment booking</li>
+              <li>Order & payment links</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-modern h-100">
+            <h5 class="service-title">Mobile Apps</h5>
+            <p class="service-sub">Flutter/React Native & Native apps — e-commerce, gyms, education.</p>
+            <ul class="feature-list muted">
+              <li>Android & iOS</li>
+              <li>Push & analytics</li>
+              <li>App store publishing</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-modern h-100">
+            <h5 class="service-title">Web & Software</h5>
+            <p class="service-sub">ERP/CRM, Billing, dashboards and integrations.</p>
+            <ul class="feature-list muted">
+              <li>Role based access</li>
+              <li>Secure backups</li>
+              <li>Custom workflows</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-modern h-100">
+            <h5 class="service-title">Digital Marketing</h5>
+            <p class="service-sub">SEO, Google Ads, Social Media & Content designed for ROI.</p>
+            <ul class="feature-list muted">
+              <li>SEO & technical audits</li>
+              <li>PPC & retargeting</li>
+              <li>Content & creative</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP (DEEP DIVE) -->
+  <section id="whatsapp" class="py-5 border-top" >
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h3>WhatsApp Automation & AI Agents</h3>
+          <p class="muted">Automate lead capture, qualification and purchase flows inside WhatsApp. Reduce response time, increase conversions.</p>
+          <ul class="muted">
+            <li>AI intent detection & routing</li>
+            <li>Template messages & compliance</li>
+            <li>Webhook integrations & analytics</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-modern">
+            <h6 class="mb-2">Why it matters</h6>
+            <p class="muted mb-0">Immediate responses increase lead conversion. Hand over to human agents when needed, collect payments and capture data in one place.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETING -->
+  <section id="marketing" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card-modern">
+            <h4>SEO & Google Ads</h4>
+            <p class="muted">Technical SEO, keyword strategy and ROI-focused ad campaigns.</p>
+            <ul class="muted">
+              <li>On-page & technical fixes</li>
+              <li>Campaign setup & optimization</li>
+              <li>Conversion tracking & dashboards</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card-modern">
+            <h4>Social Media & Content</h4>
+            <p class="muted">Creative assets, targeted campaigns and community growth.</p>
+            <ul class="muted">
+              <li>Content calendar & copy</li>
+              <li>Paid social creative & targeting</li>
+              <li>Email & drip nurture</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGES (from your PDF) -->
+  <section class="py-5 border-top">
+    <div class="container">
+      <h5 class="mb-3">Design & Visuals (from brochure)</h5>
+      <!-- Grid of images — replace filenames if yours are different -->
+      <div class="row g-3">
+        <!-- Example: you have many images extracted; list a few common ones. -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card-modern">
+            <img src="images/image_p1_1.jpeg" alt="graphic" class="img-fluid rounded">
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card-modern">
+            <img src="images/image_p2_1.jpeg" alt="graphic" class="img-fluid rounded">
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card-modern">
+            <img src="images/image_p3_1.jpeg" alt="graphic" class="img-fluid rounded">
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card-modern">
+            <img src="images/image_p4_1.jpeg" alt="graphic" class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+      <p class="muted mt-3">If filenames differ, change the `src` to match the files in your `images/` folder.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5 border-top">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-6">
+          <h3>Contact Us</h3>
+          <p class="muted">Ready to convert your brochure into high-converting digital funnels? Share your brief and timeline.</p>
+
+          <div class="card-modern">
+            <p class="mb-1"><strong>Email</strong></p>
+            <p class="muted">contact@nexusneofox.com</p>
+            <p class="mb-1"><strong>Phone</strong></p>
+            <p class="muted">+91 70105 39367, +91 90030 86229</p>
+            <p class="mb-0 muted"><strong>Office</strong> — Krapes Solutions, Ramapuram, Chennai 600089</p>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card-modern">
+            <form id="contactForm">
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input class="form-control bg-transparent text-white" name="name" required placeholder="Your name">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control bg-transparent text-white" name="email" required placeholder="you@example.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Phone / WhatsApp</label>
+                <input class="form-control bg-transparent text-white" name="phone" placeholder="+91">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control bg-transparent text-white" name="message" rows="4" placeholder="Tell us about your project"></textarea>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary-gradient" type="submit">Send Enquiry</button>
+                <a href="mailto:contact@nexusneofox.com" class="btn btn-outline-light">Email Us</a>
+              </div>
+              <div class="form-text muted mt-2">We respect your privacy. No spam — only proposals.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container text-center">
+      <small>© <span id="yr"></span> Nexus Neofox • Digital Marketing & Tech Solutions</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Simple form handler: opens mail client if not connected to backend
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const fd = new FormData(this);
+      const name = fd.get('name') || '';
+      const email = fd.get('email') || '';
+      const phone = fd.get('phone') || '';
+      const message = fd.get('message') || '';
+      const subject = encodeURIComponent('Nexus Neofox enquiry from ' + name);
+      const body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\n\n' + message);
+      window.location.href = 'mailto:contact@nexusneofox.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
